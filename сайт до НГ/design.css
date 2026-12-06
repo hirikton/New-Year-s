@@ -1,0 +1,283 @@
+/* --- Переменные и сброс --- */
+:root {
+    --bg-color: #f4f6f8;
+    --white: #ffffff;
+    --text-dark: #333333;
+    --text-gray: #666666;
+    --accent: #ff6b6b;
+    --light-blue: #eef2f5;
+    --container-width: 1200px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ----------------------------------- Шапка ----------------------------------- */
+.main-header {
+    background-color: var(--white);
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+}
+
+.desktop-nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+
+.desktop-nav a:hover {
+    color: var(--accent);
+}
+
+.mobile-toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+/* ----------------------------------- секции ----------------------------------- */
+
+.section-works {
+    max-width: 870px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    font-weight: bold;
+    font-family: heebo, bold;
+}
+
+/* -------------------------------------- Заголовок  -------------------------------------- */
+.section-title {
+    font-size: 42px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+}
+
+.work-img {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.outline {
+    display: inline-block;
+    background-color: #1a2a4a;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 4px 14px;
+    border-radius: 50px;
+}
+
+.st {
+    color: #999999;
+    font-size: 0.9rem;
+}
+
+/* --------------------------------------  текст -------------------------------------- */
+.text {
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 40px;
+
+}
+
+/* -------------------------------------- дашборд -------------------------------------- */
+.photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 50px;
+}
+
+/* -------------------------------------- Заголовки -------------------------------------- */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* -------------------------------------- Красная машинка -------------------------------------- */
+.car img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin: 40px 0;
+}
+
+/* ----------------------------------- настройки ----------------------------------- */
+.settings img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.section-title {
+    margin-right: 422px;
+    font-size: 48px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+/* ----------------------------------- обводка даты ----------------------------------- */
+.outline {
+    display: inline-block;
+    background-color: #FF6464;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 4px 8px;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 1;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.01);
+}
+/* ----------------------------------- редакция текста после даты ----------------------------------- */
+.st{
+    color: #8695A4;
+}
+/* ----------------------------------- подчеркивание ----------------------------------- */
+.main-header a {
+    text-decoration: none;
+}
+
+.hero a {
+    text-decoration: none;
+}
+
+.section-light a {
+    text-decoration: none;
+}
+
+/* ----------------------------------- подвал ----------------------------------- */
+footer {
+    background-color: var(--white);
+    padding: 40px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.socials a {
+    margin: 0 10px;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+}
+/* ----------------------------------- Аддаптив ----------------------------------- */
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .view-all {
+        align-self: flex-end;
+    }
+
+    .work-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .work-img img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .work-meta {
+        justify-content: center;
+    }
+}
+
+.socials img {
+    margin-right: 20px;
+}
+
+.socials img:last-child {
+    margin-right: 0;
+}

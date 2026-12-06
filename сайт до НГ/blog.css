@@ -1,0 +1,174 @@
+/*------------------------------blog.html------------------------------*/
+/* ----------------------------------- Header ----------------------------------- */
+.main-header {
+    background-color: var(--white);
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+}
+
+.desktop-nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+
+.desktop-nav a:hover {
+    color: var(--accent);
+}
+
+.mobile-toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+/* ----------------------------------- Подвал ----------------------------------- */
+footer {
+    background-color: var(--white);
+    padding: 40px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.socials a {
+    margin: 0 10px;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+}
+
+/* ----------------------------------- блог ----------------------------------- */
+.blog-section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-size: 2.4rem;
+    color: var(--text-dark);
+    margin-bottom: 40px;
+}
+
+.posts-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+.post-card {
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 40px;
+}
+
+.post-title {
+    font-size: 1.8rem;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+.post-tags {
+    color: #8695A4;
+    font-weight: 600;
+}
+
+.post-excerpt {
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+/* ----------------------------------- подчеркивание ----------------------------------- */
+.main-header a {
+    text-decoration: none;
+}
+
+/* ----------------------------------- Адаптив ----------------------------------- */
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-toggle {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .view-all {
+        align-self: flex-end;
+    }
+
+    .work-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .work-img img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .work-meta {
+        justify-content: center;
+    }
+}
+
+.socials img {
+    margin-right: 20px;
+}
+
+.socials img:last-child {
+    margin-right: 0;
+}
